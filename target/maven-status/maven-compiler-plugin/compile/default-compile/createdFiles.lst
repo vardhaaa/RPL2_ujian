@@ -1,0 +1,16 @@
+com\mycompany\perpus\view\BukuView$3.class
+com\mycompany\perpus\view\BukuView$2.class
+com\mycompany\perpus\view\TransaksiBuku$2.class
+com\mycompany\perpus\view\TransaksiBuku.class
+com\mycompany\perpus\dao\BukuDAO.class
+com\mycompany\perpus\Perpus.class
+com\mycompany\perpus\config\HibernateUtil.class
+com\mycompany\perpus\dao\TransaksiDAO.class
+com\mycompany\perpus\view\BukuView$1.class
+com\mycompany\perpus\view\TransaksiBuku$1.class
+com\mycompany\perpus\config\SpringConfig.class
+com\mycompany\perpus\view\BukuView.class
+com\mycompany\perpus\entity\Buku.class
+com\mycompany\perpus\entity\Transaksi.class
+com\mycompany\perpus\service\BukuService.class
+com\mycompany\perpus\service\TransaksiService.class
