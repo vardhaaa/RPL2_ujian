@@ -71,7 +71,6 @@ public class TransaksiBuku extends javax.swing.JFrame {
     }
     
     @SuppressWarnings("unchecked")
-    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
         jLabel1 = new javax.swing.JLabel();
@@ -279,18 +278,18 @@ public class TransaksiBuku extends javax.swing.JFrame {
             loadTable();
             resetForm();
 
-        } catch (NumberFormatException nfEx) { // nfEx sudah benar, hindari konflik 'e'
+        } catch (NumberFormatException nfEx) { 
         JOptionPane.showMessageDialog(this, "ID Buku harus berupa angka!");
 
-    } catch (ParseException parseEx) { // parseEx sudah benar
+    } catch (ParseException parseEx) {
         logger.log(Level.WARNING, "Error parsing tanggal.", parseEx);
         JOptionPane.showMessageDialog(this, "Format Tanggal salah! Gunakan format: dd-MM-yyyy");
         
-    } catch (HeadlessException headEx) { // headEx sudah benar
+    } catch (HeadlessException headEx) { 
         logger.log(Level.SEVERE, "Terjadi kesalahan saat menyimpan transaksi (Lingkungan Headless).", headEx);
         JOptionPane.showMessageDialog(this, "Gagal menyimpan transaksi atau mengupdate stok. Cek log server/konfigurasi.");
 
-    } catch (Exception commonEx) { // commonEx sudah benar
+    } catch (Exception commonEx) { 
         logger.log(Level.SEVERE, "Terjadi kesalahan umum saat menyimpan transaksi.", commonEx);
         JOptionPane.showMessageDialog(this, "Gagal menyimpan transaksi atau mengupdate stok. Detail: " + commonEx.getMessage());
     }
@@ -307,7 +306,6 @@ try {
         int idBuku = Integer.parseInt(idBukuStr);
         bukuDipilih = bukuService.findById(Long.valueOf(idBuku));
         if (bukuDipilih != null) {
-            // Tampilkan Judul dan Jumlah Buku (Stok) pada label yang benar
             judulbukuLabel.setText("Judul: " + bukuDipilih.getJudul());
             stokbukuLabel.setText("Stok Tersedia: " + String.valueOf(bukuDipilih.getJumlahBuku()));
             JOptionPane.showMessageDialog(this, "Buku ditemukan: " + bukuDipilih.getJudul() + " (Stok: " + bukuDipilih.getJumlahBuku() + ")");
@@ -317,11 +315,9 @@ try {
             JOptionPane.showMessageDialog(this, "ID Buku tidak ditemukan!");
             bukuDipilih = null;
         }
-    } catch (NumberFormatException nfEx) { // Mengganti 'e' menjadi 'nfEx'
-    // Logging opsional di sini jika Anda ingin mencatat input yang salah
-    // logger.log(Level.WARNING, "Format ID Buku salah.", nfEx);
+    } catch (NumberFormatException nfEx) {
     JOptionPane.showMessageDialog(this, "ID Buku harus berupa angka.");
-} catch (HeadlessException headEx) { // Mengganti 'e' menjadi 'headEx'
+} catch (HeadlessException headEx) {
     logger.log(Level.SEVERE, "Error saat mencari buku (Lingkungan Headless).", headEx);
     JOptionPane.showMessageDialog(this, "Gagal mencari buku. Cek koneksi atau detail error.");
 }
@@ -370,10 +366,10 @@ private void editActionPerformed() {
         if (statusBaru.equalsIgnoreCase("Kembali") && tglKembaliStr.isEmpty()) {
             // Jika Kembali tapi field kosong, set ke tanggal hari ini
             t.setTanggalKembali(new java.util.Date()); 
-            jFormattedTextField2.setText(SDF.format(t.getTanggalKembali())); // Gunakan SDF
+            jFormattedTextField2.setText(SDF.format(t.getTanggalKembali())); 
         } else if (!tglKembaliStr.isEmpty()) {
             // Jika field diisi manual
-            t.setTanggalKembali(SDF.parse(tglKembaliStr)); // Gunakan SDF
+            t.setTanggalKembali(SDF.parse(tglKembaliStr)); 
         } else {
             // Jika status Pinjam/Hilang, atau field kosong
             t.setTanggalKembali(null);
