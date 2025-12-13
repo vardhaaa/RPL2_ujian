@@ -13,19 +13,18 @@ public class TransaksiService {
     public TransaksiService() {
     }
     
-    // File: com.mycompany.perpus.service.TransaksiService.java (Periksa ini)
 
 public void save(Transaksi transaksi) {
     Transaction transaction = null;
     try (Session session = HibernateUtil.getSessionFactory().openSession()) {
         transaction = session.beginTransaction();
-        session.save(transaksi); // <-- PASTIKAN ADA session.save()
+        session.save(transaksi); 
         transaction.commit();
     } catch (Exception e) {
         if (transaction != null) {
             transaction.rollback();
         }
-        throw new RuntimeException("Gagal menyimpan transaksi.", e); // Ganti Exception generik
+        throw new RuntimeException("Gagal menyimpan transaksi.", e); 
     }
 }
      
@@ -57,7 +56,7 @@ public void save(Transaksi transaksi) {
             return session.createQuery("FROM Transaksi", Transaksi.class).list();
         } catch (Exception e) {
             System.err.println("Error fetching transactions: " + e.getMessage());
-            return java.util.Collections.emptyList(); // Mengembalikan list kosong jika gagal
+            return java.util.Collections.emptyList(); 
         }
     }
 
@@ -75,7 +74,7 @@ public void update(Transaksi t) {
     }
 }
 
-    // Implementasi Metode Delete yang sesuai dengan tipe Long dari View
+    // Implementasi Metode Delete 
 public void delete(Long idTransaksi) {
     Transaction tx = null;
     try (Session session = HibernateUtil.getSessionFactory().openSession()) {
