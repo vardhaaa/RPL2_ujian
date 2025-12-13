@@ -108,7 +108,7 @@ public class TransaksiBuku extends javax.swing.JFrame {
 
         jLabel6.setText("STATUS");
 
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pinjam", "Kembali", "Hilang"}));
+        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pinjam", "Kembali" }));
 
         TAMBAH.setText("TAMBAH");
         TAMBAH.addActionListener(new java.awt.event.ActionListener() {
