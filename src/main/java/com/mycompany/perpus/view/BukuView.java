@@ -455,14 +455,12 @@ private void hapusActionPerformed() {
     private javax.swing.JTable jTable2;
     // End of variables declaration//GEN-END:variables
 
-    
 private void loadStatusCombo() {}
 
 private void fillFieldsFromTable() {
 // Mendapatkan indeks baris yang dipilih
 int selectedRow = jTable2.getSelectedRow();
 if (selectedRow != -1) {
-// Mendapatkan Model Tabel
 DefaultTableModel model = (DefaultTableModel) jTable2.getModel();
 // Mengambil nilai dari kolom berdasarkan indeks (dimulai dari 0)
 String idValue = model.getValueAt(selectedRow, 0).toString(); // Kolom ID (0)
@@ -471,7 +469,6 @@ String penulisValue = model.getValueAt(selectedRow, 2).toString(); // Kolom Penu
 String kategoriValue = model.getValueAt(selectedRow, 3).toString(); // Kolom Kategori (3)
 String tahunValue = model.getValueAt(selectedRow, 4).toString(); // Kolom Tahun (4)
 String statusValue = model.getValueAt(selectedRow, 5).toString(); // Kolom Status (5)
-
 // Mengisi komponen input form
 ID.setText(idValue);
 JUDUL.setText(judulValue);
@@ -479,5 +476,4 @@ PENULIS.setText(penulisValue);
 JUMLAH_BUKU.setText(kategoriValue);
 THN_TERBIT.setText(tahunValue);
 STATUS.setSelectedItem(statusValue);
-}
-}}
+}}}
