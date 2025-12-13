@@ -57,7 +57,6 @@ public class TransaksiBuku extends javax.swing.JFrame {
             resetActionPerformed();
         });
         
-        // Listener untuk tombol Cari Buku
         searchbtn.addActionListener((java.awt.event.ActionEvent evt) -> {
             btnCariActionPerformed();
         });
@@ -478,7 +477,6 @@ private void hapusActionPerformed() {
             Object idBukuObj = jTable1.getValueAt(selectedRow, 1);
             Object statusObj = jTable1.getValueAt(selectedRow, 6);
             
-            // Periksa NullPointerException
             if (idBukuObj == null || statusObj == null) {
                 JOptionPane.showMessageDialog(this, "Data transaksi pada baris terpilih tidak lengkap (ID Buku atau Status kosong).");
                 return;
