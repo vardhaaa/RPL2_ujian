@@ -147,7 +147,7 @@ RESET.addActionListener((java.awt.event.ActionEvent evt) -> {
 
         jLabel7.setText("STATUS");
 
-        STATUS.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Tersedia", "Dipinjam", "Hilang" }));
+        STATUS.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Tersedia", "Dipinjam" }));
         STATUS.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 STATUSActionPerformed(evt);
